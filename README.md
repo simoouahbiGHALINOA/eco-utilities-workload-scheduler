@@ -1,30 +1,55 @@
+<div align="center">
+
 # eco-utilities-workload-scheduler
 
-A bounded workload scheduler with deadline, priority, and dependency-aware selection.
+**ECO-SYS | Utilities Workload Scheduler**
 
-## Domain
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-utilities-workload-scheduler/blob/main/LICENSE)
+[![Technology: Rust](https://img.shields.io/badge/Technology-Rust-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-utilities-workload-scheduler)
 
-This repository implements utility operations behavior around meters and utility-reading records.
+</div>
 
-## Run
+---
+
+## Overview
+
+**eco-utilities-workload-scheduler** is the ECO-SYS project for workload scheduling. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
+
+## Project layout
+
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
+
+## Development
+
+The primary implementation technology is **Rust**.
 
 ```powershell
-cargo run
+cargo test
 ```
 
-## Validate
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-```powershell
-cargo fmt --all -- --check
-cargo clippy --all-targets -- -D warnings
-cargo test --all-targets
-cargo build --all-targets
-```
+## ECO-SYS integration
 
-## Architecture
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
 
-- Typed Rust domain model
-- Explicit error types
-- Deterministic selection or integrity logic
-- Unit tests
-- GitHub Actions CI
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-utilities-workload-scheduler/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-utilities-workload-scheduler) | [README](https://github.com/simoouahbiGHALINOA/eco-utilities-workload-scheduler#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-utilities-workload-scheduler/blob/main/LICENSE)
+
+</div>
